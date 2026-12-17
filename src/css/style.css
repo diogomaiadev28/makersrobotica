@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gteal: #029da1;
+  --color-gyellow: #fba819;
+  --color-gpurple: #806bbc;
+  --color-gcoral: #f56549;
+
+  --color-gtealbg: #e4f7f6;
+  --color-gyellowbg: #fff5db;
+  --color-gpurplebg: #f0ebfa;
+  --color-gcoralbg: #fff0eb;
+
+  --color-gnavy: #1a1f4d;
+  --color-gline: #e9eaf0;
+  --color-gfooterwhite: #e6e8f5;
+  --color-gmuted: #606684;
+  --color-gcream: #faf9f5;
+  --color-gink: #282d55;
+  --color-gtint: #e8f8f6;
+
+  --breakpoint-start: 862px;
+  --breakpoint-xs: 510px;
+}
+
+:root {
+  font-size: 62.5%;
+  --gtealbg: #e4f7f6;
+  --gyellowbg: #fff5db;
+  --gpurplebg: #f0ebfa;
+  --gcoralbg: #fff0eb;
+}
+
+@layer base {
+  *, *::before, *::after {
+    @apply duration-300 ease-in-out;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@keyframes float {
+  50% {
+    transform: translateY(-12px);
+  }
+}
