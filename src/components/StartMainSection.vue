@@ -16,7 +16,7 @@
           </a>
         </div>
       </div>
-      <div class="relative w-full min-h-[45rem] flex items-center justify-center -order-1 max-start:w-[70%] place-self-center max-md:w-[90%] max-md:min-h-0">
+      <div class="relative w-full min-h-[45rem] flex items-center justify-center max-start:-order-1 max-start:w-[70%] place-self-center max-md:w-[90%] max-md:min-h-0">
         <img class="relative block z-2 max-w-full w-full drop-shadow-[0_2.2rem_2.2rem_rgba(26,31,77,.1)] animate-[float_5s_ease-in-out_infinite]" src="/src/img/makerspicture.png" alt="">
       </div>
     </div>
